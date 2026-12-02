@@ -1,0 +1,8 @@
+#!/bin/sh
+
+# cmux runs preferred editors without a terminal. Start one for Neovim.
+set -eu
+
+file=${1:?Expected a file to open}
+quoted_file=$(printf '%s' "$file" | sed "s/'/'\\\\''/g")
+exec /opt/homebrew/bin/cmux new-surface --focus true --command "exec nvim '$quoted_file'"

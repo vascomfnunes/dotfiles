@@ -211,6 +211,7 @@ dotlink yazi .config/yazi
 dotlink bin/serve .local/bin/serve
 dotlink bin/git-commit-ai .local/bin/git-commit-ai
 dotlink bin/nvim-edit .local/bin/nvim-edit
+dotlink bin/cmux-nvim .local/bin/cmux-nvim
 dotlink bin/btop-themed .local/bin/btop-themed
 
 # OpenCode's shared agent instructions.

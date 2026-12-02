@@ -50,6 +50,11 @@ OpenCode rewrites its config atomically, so `install.sh` merges
 Subagent definitions in `opencode/agents/` are linked individually into
 `~/.config/opencode/agents/`, which OpenCode reloads as soon as a file changes.
 
+For cmux, `cmux/cmux.json` uses Cmd+1–9 for tabs, Ctrl+1–9 for workspaces,
+and Neovim in a new cmux tab for files opened from the file explorer. Apply these settings to
+`~/.config/cmux/cmux.json` manually; the installer does not manage that file.
+Reload cmux's configuration after changing it.
+
 ## Updating
 
 `dotupdate` pulls the latest changes and reruns the installer:

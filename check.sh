@@ -6,7 +6,7 @@ DOTFILES_DIR="$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)"
 cd "$DOTFILES_DIR"
 
 echo "Checking POSIX shell syntax..."
-sh -n install.sh agents/*.sh bin/serve bin/git-commit-ai bin/nvim-edit bin/btop-themed
+sh -n install.sh agents/*.sh bin/serve bin/git-commit-ai bin/nvim-edit bin/cmux-nvim bin/btop-themed
 
 echo "Checking Zsh syntax..."
 zsh -n zsh/zshrc zsh/zshenv
@@ -30,7 +30,7 @@ for agent in opencode/agents/*.md; do
 done
 
 echo "Running ShellCheck..."
-shellcheck install.sh agents/*.sh bin/serve bin/git-commit-ai bin/nvim-edit bin/btop-themed
+shellcheck install.sh agents/*.sh bin/serve bin/git-commit-ai bin/nvim-edit bin/cmux-nvim bin/btop-themed
 
 echo "Checking agent skill installation..."
 sh agents/test-install-skills.sh

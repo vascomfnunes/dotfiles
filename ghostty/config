@@ -11,7 +11,7 @@ font-feature = -calt
 cursor-style-blink = true
 shell-integration-features = no-cursor
 # Always confirm before closing a surface or quitting, even when idle.
-confirm-close-surface = always
+confirm-close-surface = false
 mouse-hide-while-typing = true
 
 
